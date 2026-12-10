@@ -1,0 +1,7 @@
+# 3y5p-2b5756
+*.log
+.bundle/
+composer.lock
+.DS_Store
+target/
+# 96mn-edd5
