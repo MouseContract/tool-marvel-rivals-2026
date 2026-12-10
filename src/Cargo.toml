@@ -1,0 +1,7 @@
+[package]
+name = "tool_marvel_rivals_2026"
+version = "0.1.6"
+edition = "2021"
+
+[dependencies]
+# 98c4-09cb
